@@ -1,0 +1,52 @@
+.factorial-page{
+    font-family: system-ui, 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    max-width: 780px;
+    margin: 0 auto;   
+    padding: 28px 20px;
+    background-color: #a9f9f9;
+    min-height: 100vh;
+}
+
+.factorial-controls{
+    display: flex;
+    gap: 10px;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+}
+
+.factorial-controls label{
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    color:#020229;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+}
+
+.factorial-controls input{
+    padding: 7px 10px;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    font-size: 14px;
+    font-family: monospace;
+    width: 90px;
+}
+
+.factorial-btn {
+    padding: 7px 16px;
+    background: #228be6;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    font-family: monospace;
+    font-weight: bold;
+}
+
+.factorial-trace {
+    font-family: monospace;
+    font-size: 13px;
+}
