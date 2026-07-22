@@ -50,3 +50,22 @@
     font-family: monospace;
     font-size: 13px;
 }
+
+.factorial-trace-step {
+    padding: 4px 10px;
+    border-left: 3px #dee2e6;
+    margin-bottom:  2px;
+    background: #fafafa;
+}
+
+.factorial-trace-step.base {
+    border-color: #2f9e44;
+    background: #ebebeb;
+    color: #2f9e44;
+}
+
+.factorial-trace-step.result {
+    border-color: #228be6;
+    background: #e7f5ff;
+    color: #228be6;
+}
